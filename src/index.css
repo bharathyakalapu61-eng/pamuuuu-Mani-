@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+body {
+  background-color: #020617;
+  color: #fff;
+  overflow: hidden; /* Prevent scrolling during game */
+}
